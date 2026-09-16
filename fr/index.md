@@ -27,6 +27,10 @@ Hormis mes recherches, je suis également chargé de tâches d'enseignement. Dep
 <ul class="news-list">
   <li>
     <span class="news-date">[Sep. 2026]</span>
+    <span class="news-text">Ma publication "Revisiting the dynamical properties of Pedlosky’s two-layer model for finite amplitude baroclinic waves" a été acceptée dans <i>Chaos: An Interdisciplinary Journal of Nonlinear Science</i>!</span>
+  </li>
+  <li>
+    <span class="news-date">[Sep. 2026]</span>
     <span class="news-text">Mon site personnel est lancé.</span>
   </li>
 

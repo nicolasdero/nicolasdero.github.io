@@ -25,6 +25,10 @@ Besides conducting research, I am also involved in teaching. Since the beginning
 <ul class="news-list">
   <li>
     <span class="news-date">[Sep. 2026]</span>
+    <span class="news-text">My paper "Revisiting the dynamical properties of Pedlosky’s two-layer model for finite amplitude baroclinic waves" was accepted in <i>Chaos: An Interdisciplinary Journal of Nonlinear Science</i>!</span>
+  </li>
+  <li>
+    <span class="news-date">[Sep. 2026]</span>
     <span class="news-text">Personal website released.</span>
   </li>
 

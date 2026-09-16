@@ -14,20 +14,25 @@ Mountain lover and active member of the <a href="https://www.sac-cas.ch/en/">Swi
 
 <div style="margin-top: 2em;"></div>
 
-For those unfamiliar with the terminology, 100 m of D+ corresponds to 100 meters of elevation gain, while 100 m of D− corresponds to 100 meters of elevation loss. By clicking on "GPX", you can download the corresponding hike itinerary in GPX format. Note that the indicated D+ and D− may differ from the values recorded in the GPX files, as some itineraries had to be adapted due to weather conditions and local constraints. The difficulty scale follows that of the Swiss Alpine Club, which can be found <a href="https://www.sac-cas.ch/en/ausbildung-und-sicherheit/tourenplanung/grading-systems/">here</a>.
+For those unfamiliar with the terminology, 100 m of D+ corresponds to 100 meters of elevation gain, while 100 m of D− corresponds to 100 meters of elevation loss. The difficulty scale follows that of the Swiss Alpine Club, which can be found <a href="https://www.sac-cas.ch/en/ausbildung-und-sicherheit/tourenplanung/grading-systems/">here</a>. By clicking on "GPX", you can download the corresponding hike itinerary in GPX format.
 
 <h3 style="margin-top: 2em; margin-bottom: 0.5em;">[2026]</h3>
 
 <ul>
 
   <li>
+    <strong>Üssers Barrhorn from Gruben VS to Ayer via the Turtmannhütte SAC</strong> (2 jours)<br>
+    33.3 km&nbsp;&nbsp;·&nbsp;&nbsp;2610 m D+&nbsp;&nbsp;·&nbsp;&nbsp;2960 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3+&nbsp;&nbsp;·&nbsp;&nbsp;GPX <a href="/assets/GPX/gruben_barrhorn.gpx">day 1</a> et <a href="/assets/GPX/turtmannhutte_ayer.gpx">day 2</a>
+  </li>
+
+  <li>
     <strong>From Le Grand-Bornand to Bonneville via the Refuge de Lessy</strong> (2 days)<br>
-    31.3 km&nbsp;&nbsp;·&nbsp;&nbsp;1850 m D+&nbsp;&nbsp;·&nbsp;&nbsp;2305 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3&nbsp;&nbsp;·&nbsp;&nbsp;GPX <a href="/assets/GPX/grand_bornand_lessy.gpx">day 1</a> and <a href="/assets/GPX/lessy_bonneville.gpx">day 2</a>
+    27.25 km&nbsp;&nbsp;·&nbsp;&nbsp;1610 m D+&nbsp;&nbsp;·&nbsp;&nbsp;2090 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3&nbsp;&nbsp;·&nbsp;&nbsp;GPX <a href="/assets/GPX/grand_bornand_lessy.gpx">day 1</a> and <a href="/assets/GPX/lessy_bonneville.gpx">day 2</a>
   </li>
 
   <li>
     <strong>Grand Balcon Nord loop via the Plan de l'Aiguille du Midi and the Refuge de Montenvers</strong><br>
-    17.1 km&nbsp;&nbsp;·&nbsp;&nbsp;1370 m D+&nbsp;&nbsp;·&nbsp;&nbsp;1360 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/assets/GPX/grand_balcon_nord.gpx">GPX</a>
+    17.1 km&nbsp;&nbsp;·&nbsp;&nbsp;1290 m D+&nbsp;&nbsp;·&nbsp;&nbsp;1290 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/assets/GPX/grand_balcon_nord.gpx">GPX</a>
   </li>
 
   <li>
@@ -37,7 +42,7 @@ For those unfamiliar with the terminology, 100 m of D+ corresponds to 100 meters
 
   <li>
     <strong>Moléson from Neirivue to Moléson-sur-Gruyères</strong><br>
-    13.5 km&nbsp;&nbsp;·&nbsp;&nbsp;1290 m D+&nbsp;&nbsp;·&nbsp;&nbsp;940 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/assets/GPX/moleson.gpx">GPX</a>
+    12.2 km&nbsp;&nbsp;·&nbsp;&nbsp;1270 m D+&nbsp;&nbsp;·&nbsp;&nbsp;920 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/assets/GPX/moleson.gpx">GPX</a>
   </li>
 </ul>
 
