@@ -186,6 +186,16 @@ Bourse d’un an destinée aux diplômé·es de l’Université libre de Bruxell
 
 <div class="cv-entry">
 <div class="cv-date">
+18–23 novembre 2026
+</div>
+<div class="cv-description">
+<strong>Invité à la Nanyang Technological University</strong>, Singapour.<br> Visite du Prof. Stéphane Vannitsem afin de discuter de projets et d'idées de recherche, ainsi que de rencontrer ses collaborateurs locaux. Organisation d’un séminaire au cours duquel j’ai présenté notre article « Revisiting the dynamical properties of Pedlosky’s two-layer model for finite amplitude baroclinic waves ».<br>
+<i>Contribution personnelle : présentation.</i>
+</div>
+</div>
+
+<div class="cv-entry">
+<div class="cv-date">
 23–26 juin 2026
 </div>
 <div class="cv-description">
@@ -289,7 +299,8 @@ Présentation des thématiques actuelles dans le domaine des systèmes soumis à
 </div>
 <div class="cv-description">
 <strong>Invité à l’Université de Genève</strong>, Genève, Suisse.<br>
-Présentation de la thèse de master.
+Présentation de la thèse de master.<br>
+<i>Contribution personnelle : présentation.</i>
 </div>
 </div>
 

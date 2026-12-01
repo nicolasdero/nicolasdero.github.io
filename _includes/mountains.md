@@ -6,7 +6,7 @@
 
 <br>
 
-— Friedrich Nietzsche, <i>Twilight of the Idols</i>, “Maxims and Arrows”, §34
+<!-- — Friedrich Nietzsche, <i>Twilight of the Idols</i>, “Maxims and Arrows”, §34 -->
 
 </div>
 
@@ -19,6 +19,11 @@ For those unfamiliar with the terminology, 100 m of D+ corresponds to 100 meters
 <h3 style="margin-top: 2em; margin-bottom: 0.5em;">[2026]</h3>
 
 <ul>
+
+ <li>
+    <strong>Pointe de l'Aiguille and pointe d'Aveneyre via Malatraix</strong><br>
+    16.7 km&nbsp;&nbsp;·&nbsp;&nbsp;1470 m D+&nbsp;&nbsp;·&nbsp;&nbsp;1470 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3 (a few T4 sections)&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/assets/GPX/pointe_aiguille.gpx">GPX</a>
+  </li>
 
   <li>
     <strong>Üssers Barrhorn from Gruben VS to Ayer via the Turtmannhütte SAC</strong> (2 jours)<br>

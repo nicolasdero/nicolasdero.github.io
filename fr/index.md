@@ -25,6 +25,14 @@ Hormis mes recherches, je suis également chargé de tâches d'enseignement. Dep
 <h2>Actualités</h2>
 
 <ul class="news-list">
+<li>
+    <span class="news-date">[Nov. 2026]</span>
+    <span class="news-text">Ma publication "From phase space to Krylov space, one shell at a time" a été acceptée dans <i>Journal of High Energy Physics</i>!</span>
+  </li>
+<li>
+    <span class="news-date">[Nov. 2026]</span>
+    <span class="news-text">J’ai rendu visite au Prof. Stéphane Vannitsem à NTU Singapore et organisé un séminaire au cours duquel j’ai présenté mon travail récent sur la croissance des ondes baroclines et le chaos.</span>
+  </li>
   <li>
     <span class="news-date">[Sep. 2026]</span>
     <span class="news-text">Ma publication "Revisiting the dynamical properties of Pedlosky’s two-layer model for finite amplitude baroclinic waves" a été acceptée dans <i>Chaos: An Interdisciplinary Journal of Nonlinear Science</i>!</span>

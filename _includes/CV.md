@@ -186,6 +186,16 @@ One-year scholarship awarded to graduates from the Université libre de Bruxelle
 
 <div class="cv-entry">
 <div class="cv-date">
+18–23 November 2026
+</div>
+<div class="cv-description">
+<strong>Invite speaker at the Nanyang Technological University</strong>, Singapore.<br> Visit of Prof. Stéphane Vannitsem to discuss projects and research ideas, and meet with his local collaborators. Organized a seminar in which I presented our paper "Revisiting the dynamical properties of Pedlosky’s two-layer model for finite amplitude baroclinic waves".<br>
+<i>Personal contribution: Presentation.</i>
+</div>
+</div>
+
+<div class="cv-entry">
+<div class="cv-date">
 23-26 June 2026
 </div>
 <div class="cv-description">
@@ -270,7 +280,8 @@ Hot topics in driven, two-dimensional, and topological matter.<br>
 <i>Personal contribution: None.</i> 
 </div> 
 </div> 
-<div class="cv-entry"> <div class="cv-date"> 24 May 2022 </div> <div class="cv-description"> <strong>Invited speaker at the University of Geneva</strong>, Geneva, Switzerland.<br> Master's thesis presentation. 
+<div class="cv-entry"> <div class="cv-date"> 24 May 2022 </div> <div class="cv-description"> <strong>Invited speaker at the University of Geneva</strong>, Geneva, Switzerland.<br> Master's thesis presentation. <br>
+<i>Personal contribution: Presentation.</i> 
 </div> 
 </div>
 

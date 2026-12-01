@@ -23,6 +23,14 @@ Besides conducting research, I am also involved in teaching. Since the beginning
 <h2>News</h2>
 
 <ul class="news-list">
+<li>
+    <span class="news-date">[Nov. 2026]</span>
+    <span class="news-text">My paper "From phase space to Krylov space, one shell at a time" was accepted in <i>Journal of High Energy Physics</i>!</span>
+  </li>
+  <li>
+    <span class="news-date">[Nov. 2026]</span>
+    <span class="news-text">I visited Prof. Stéphane Vannitsem at NTU Singapore and organized a seminar where I presented my recent work on the growth of baroclinic waves and chaos.</span>
+  </li>
   <li>
     <span class="news-date">[Sep. 2026]</span>
     <span class="news-text">My paper "Revisiting the dynamical properties of Pedlosky’s two-layer model for finite amplitude baroclinic waves" was accepted in <i>Chaos: An Interdisciplinary Journal of Nonlinear Science</i>!</span>

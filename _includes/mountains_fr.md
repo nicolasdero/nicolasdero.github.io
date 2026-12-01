@@ -6,7 +6,7 @@
 
 <br>
 
-— Friedrich Nietzsche, <i>Le Crépuscule des idoles</i>, « Maximes et pointes », §34
+<!-- — Friedrich Nietzsche, <i>Le Crépuscule des idoles</i>, « Maximes et pointes », §34 -->
 
 </div>
 
@@ -20,6 +20,11 @@ Pour celles et ceux qui ne sont pas familiers avec cette terminologie, 100 m de 
 <h3 style="margin-top: 2em; margin-bottom: 0.5em;">[2026]</h3>
 
 <ul>
+
+  <li>
+    <strong>Pointe de l'Aiguille et pointe d'Aveneyre par Malatraix</strong><br>
+    16.7 km&nbsp;&nbsp;·&nbsp;&nbsp;1470 m D+&nbsp;&nbsp;·&nbsp;&nbsp;1470 m D−&nbsp;&nbsp;·&nbsp;&nbsp;T3 (quelques passages T4)&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/assets/GPX/pointe_aiguille.gpx">GPX</a>
+  </li>
 
   <li>
     <strong>Üssers Barrhorn depuis Gruben VS à Ayer par la Turtmannhütte SAC</strong> (2 jours)<br>
